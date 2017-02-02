@@ -20,7 +20,7 @@ You can do this in either of two ways:
 * Directly add the documents in the respective collections on the mLab database.
 * Use a MongoDB management tool like Robomongo to both create and add documents to the respective collections.
 
-_The link to the question and answer files used for this project will be available here soon_
+Question and answer files used for this project are available [here](https://github.com/andela/project-arakari/tree/develop/public/resources)
 
 
 ##### 4. Set the database in your local .env file
