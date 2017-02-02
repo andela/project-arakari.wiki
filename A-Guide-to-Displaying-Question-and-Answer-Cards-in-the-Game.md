@@ -5,7 +5,7 @@ You will realize, upon cloning and running this game locally, that the question 
 
 ##### 1. Create an mLab database
 
-Refer to the official documentation on how to create an mLab database [here](https://docs.mlab.com/).
+Refer to the official documentation on how to create an mLab database [here](http://docs.mlab.com/).
 Be sure to set a database user and password.
 
 
